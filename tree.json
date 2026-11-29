@@ -175,6 +175,90 @@
     ]
   },
   {
+    "name": "PlayBooks",
+    "type": "dir",
+    "path": "PlayBooks",
+    "children": [
+      {
+        "name": "Kali-Linux",
+        "type": "dir",
+        "path": "PlayBooks/Kali-Linux",
+        "children": [
+          {
+            "name": "KALI Cheat Sheet.md",
+            "type": "file",
+            "path": "PlayBooks/Kali-Linux/KALI Cheat Sheet.md",
+            "download_url": "PlayBooks/Kali-Linux/KALI Cheat Sheet.md"
+          },
+          {
+            "name": "カリ・リナックス チートシート.md",
+            "type": "file",
+            "path": "PlayBooks/Kali-Linux/カリ・リナックス チートシート.md",
+            "download_url": "PlayBooks/Kali-Linux/カリ・リナックス チートシート.md"
+          }
+        ]
+      },
+      {
+        "name": "Red-Team Playbook",
+        "type": "dir",
+        "path": "PlayBooks/Red-Team Playbook",
+        "children": [
+          {
+            "name": "Playbook (EN).md",
+            "type": "file",
+            "path": "PlayBooks/Red-Team Playbook/Playbook (EN).md",
+            "download_url": "PlayBooks/Red-Team Playbook/Playbook (EN).md"
+          }
+        ]
+      },
+      {
+        "name": "Wi-Fi Hacking",
+        "type": "dir",
+        "path": "PlayBooks/Wi-Fi Hacking",
+        "children": [
+          {
+            "name": "Wi-Fi Hacking",
+            "type": "dir",
+            "path": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking",
+            "children": [
+              {
+                "name": "Wi-Fi Hacking.md",
+                "type": "file",
+                "path": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking/Wi-Fi Hacking.md",
+                "download_url": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking/Wi-Fi Hacking.md"
+              },
+              {
+                "name": "Wi-Fiハッキング.md",
+                "type": "file",
+                "path": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking/Wi-Fiハッキング.md",
+                "download_url": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking/Wi-Fiハッキング.md"
+              }
+            ]
+          },
+          {
+            "name": "Wi-Fi Hacking Tree",
+            "type": "dir",
+            "path": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking Tree",
+            "children": [
+              {
+                "name": "Wi-Fi Hacking Tree.md",
+                "type": "file",
+                "path": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking Tree/Wi-Fi Hacking Tree.md",
+                "download_url": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking Tree/Wi-Fi Hacking Tree.md"
+              },
+              {
+                "name": "Wi-Fiハッキングの木.md",
+                "type": "file",
+                "path": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking Tree/Wi-Fiハッキングの木.md",
+                "download_url": "PlayBooks/Wi-Fi Hacking/Wi-Fi Hacking Tree/Wi-Fiハッキングの木.md"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Security-Society",
     "type": "dir",
     "path": "Security-Society",
